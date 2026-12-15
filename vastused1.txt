@@ -1,0 +1,18 @@
+1. Mis on PowerShell ja cmdlet?
+PowerShell on käsurea tööriist, millega saab korduvaid süsteemihalduse ülesandeid automatiseerida. Käsud saab kirjutada skriptifaili (.ps1), et ei peaks kõike käsitsi tegema. 
+Cmdlet on PowerShelli sisseehitatud käsk mingi kindla toimingu jaoks. Kaks kõige vajalikumat käsku on: 
+Get-Command – otsib käske, kui täpne nimi pole meeles (nt Get-Command *Service*). 
+Get-Help – näitab käsu kasutusjuhendit ja parameetreid. 
+2. Muutujad (Variables)
+Muutuja algab alati $ märgiga (nt $a = 10). 
+Sinna saab salvestada väärtusi, et neid skriptis hiljem uuesti kasutada. 
+3. Andmetüübid (Data Types)
+Integer ([int32]): täisarv. 
+Floating Point ([float]): komaga arv. 
+String ([string]): tekst jutumärkides. 
+Boolean ([boolean]): tõeväärtus (True või False). 
+DateTime ([datetime]): kuupäev ja kellaaeg. 
+(Muutuja tüüpi saab vajadusel vaadata meetodiga .GetType()). 
+4. Massiivid (Arrays)
+Massiiv on nimekiri väärtustest, mis luuakse kujul @(...), nt $nimed = @("John", "Joe", "Mary"). 
+Elementide lugemine käib indeksi järgi ja algab alati 0-st (nt $nimed[0] annab esimese väärtuse "John"). 
